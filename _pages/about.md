@@ -552,13 +552,14 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 - IEEE Student Member (2021-Now).
 - ACM Member (2024-Now).
 - Journal Reviewer
+  - ACM Transactions on Graphics (TOG)
+  - International Journal of Computer Vision (IJCV)
   - IEEE Transactions on Multimedia (TMM)
   - IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
   - ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)
   - Pattern Recognition (PR)
-  - International Journal of Computer Vision (IJCV)
 - Conference Reviewer
-  - AAAI (2023, 2024, 2025, 2026), ICLR (2025, 2026), NeurIPS (2026)  
+  - AAAI (2023, 2024, 2025, 2026), ICLR (2025, 2026, 2027), NeurIPS (2026)  
   - ICCV (2025), CVPR (2022, 2023, 2024, 2025, 2026), ECCV (2022, 2024), 3DV (2025), BMVC (2026) 
   - SIGGRAPH (2025), SIGGRAPH Asia (2026), MM (2024), IEEE VR (2027), Eurographics (2027)  
 
