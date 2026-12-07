@@ -226,7 +226,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
   </div>
 
-  <div class='paper-box' data-category="video 3d"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/zoooo.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box' data-category="video 3d"><div class='paper-box-image'><div><div class="badge">Tech Report 2026</div><img src='images/publications/zoooo.png' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
   
   **Toward Social World Models: Emergent Stories and Playable Cinematic Worlds**  
