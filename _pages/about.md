@@ -108,6 +108,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 # 🎙️ Invited Talk
 {: #talk }
 
+- AI Film Frontiers, [SIGGRAPH Asia 2026 BoF](https://generative-ai-bof.matters.today/)
 - Teaching AI the Grammar of Film, [Tencent](https://www.tencent.com/en-us/)
 - [Video Generation Foundations](https://cveu.github.io/event/sig2026.html), [SIGGRAPH 2026 Course](https://s2026.conference-schedule.org/presentation/?id=gensub_194&sess=sess190)
 - [Redefining the Next Generation of AIGC Narratives](https://www.linkedin.com/posts/hkscienceparkincubation_cocreation-startupecosystem-ai-activity-7450377447503704064-soqn?utm_source=share&utm_medium=member_desktop&rcm=ACoAADi9DBwBeCCo7c-RsZ3X8cbEklpyhnHYPn0), [HKSTP](https://www.hkstp.org/)
@@ -224,6 +225,18 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
   </div>
 
+  <div class='paper-box' data-category="video 3d"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/zoooo.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box-text' markdown="1">
+  
+  **Toward Social World Models: Emergent Stories and Playable Cinematic Worlds**  
+  
+ Zoooo Team  
+ 
+ [Paper](https://arxiv.org/pdf/2611.35062) [Project](https://research.zoooo.ai/Zoooo-WM)    
+  
+  </div>
+  </div>
+
 
   <div class='paper-box' data-category="video"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/rewardverse.png' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
@@ -233,6 +246,31 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 [Zhenchen Tang](https://openreview.net/profile?id=~Zhenchen_Tang2), [Yang Li](https://openreview.net/profile?id=~Yang_Li69), **Songlin Yang**, [Bo Peng](http://cripac.ia.ac.cn/en/EN/column/item139.shtml), [Xiaotong Zhao](https://openreview.net/profile?id=~Xiaotong_Zhao1), [Shuai Li](https://openreview.net/profile?id=~Shuai_Li20), [Haotian Fan](https://openreview.net/profile?id=~Haotian_Fan3), [Alan Zhao](https://openreview.net/profile?id=~Alan_Zhao1), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1)  
  
  [Paper](https://arxiv.org/pdf/2609.22947) [Project](https://2kxx.github.io/RewardVerse/)  
+  
+  </div>
+  </div>
+
+    
+  <div class='paper-box' data-category="video 3d"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/proxygenbench.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box-text' markdown="1">
+  
+  **ProxyGenBench: Benchmarking Proxy-Guided Video Generation**
+  
+[Zhenchen Tang](https://openreview.net/profile?id=~Zhenchen_Tang2), [Haolin Lu](https://suikasibyl.github.io/), **Songlin Yang**, [Xiaotong Zhao](https://openreview.net/profile?id=~Xiaotong_Zhao1), [Ran Zhang](https://scholar.google.com/citations?user=V5QsRzMAAAAJ&hl=en), [Bo Peng](http://cripac.ia.ac.cn/en/EN/column/item139.shtml),  [Shuai Li](https://openreview.net/profile?id=~Shuai_Li20), [Haotian Fan](https://openreview.net/profile?id=~Haotian_Fan3), [Haobin Zhong](https://songlin1998.github.io/), [Yanni Zhang](https://songlin1998.github.io/), [Songlian Li](https://openreview.net/profile?id=~Songlian_Li1), [Ning Zhang](https://songlin1998.github.io/), [Xun Gao](https://songlin1998.github.io/), [Alan Zhao](https://openreview.net/profile?id=~Alan_Zhao1), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1)  
+ 
+ [Paper](https://arxiv.org/pdf/2611.34457)
+  
+  </div>
+  </div>
+
+  <div class='paper-box' data-category="video 3d"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/claybench.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box-text' markdown="1">
+  
+  **ClayBench: Evaluating Text-to-Clay-to-Video Generation**
+  
+  [Hohin Kwan](https://openreview.net/profile?id=~Hohin_Kwan1), [Xianghao Kong](https://scholar.google.com/citations?user=yQ0CXqUAAAAJ&hl=zh-CN), **Songlin Yang**, [Xuyi Yang](https://openreview.net/profile?id=~Xuyi_Yang1), [Zeyu Zhang](https://openreview.net/profile?id=~Zeyu_Zhang27), [Anyi Rao](https://anyirao.com/)  
+ 
+ [Paper](https://arxiv.org/pdf/2611.40848)
   
   </div>
   </div>
