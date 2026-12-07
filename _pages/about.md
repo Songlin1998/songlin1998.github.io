@@ -54,6 +54,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 </style>
 <div class="news-scroll">
 
+∙ 2026/12: Successfully organized <a href="https://cveu.github.io/">SIGGRAPH Asia 2026 AI Film Frontiers Workshop </a> as Chair.<br />
 ∙ 2026/08: Two papers are accepted by SIGGRAPH Asia 2026.<br />
 ∙ 2026/08: We are organizing <a href="https://cveu.github.io/">the 1st AI Film Frontiers </a> at SIGGRAPH Asia 2026.<br />
 ∙ 2026/08: One paper is accepted by IEEE TVCG.<br />
