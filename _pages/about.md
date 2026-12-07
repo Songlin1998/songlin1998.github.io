@@ -259,7 +259,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   
 [Zhenchen Tang](https://openreview.net/profile?id=~Zhenchen_Tang2), [Haolin Lu](https://suikasibyl.github.io/), **Songlin Yang**, [Xiaotong Zhao](https://openreview.net/profile?id=~Xiaotong_Zhao1), [Ran Zhang](https://scholar.google.com/citations?user=V5QsRzMAAAAJ&hl=en), [Bo Peng](http://cripac.ia.ac.cn/en/EN/column/item139.shtml),  [Shuai Li](https://openreview.net/profile?id=~Shuai_Li20), [Haotian Fan](https://openreview.net/profile?id=~Haotian_Fan3), [Haobin Zhong](https://songlin1998.github.io/), [Yanni Zhang](https://songlin1998.github.io/), [Songlian Li](https://openreview.net/profile?id=~Songlian_Li1), [Ning Zhang](https://songlin1998.github.io/), [Xun Gao](https://songlin1998.github.io/), [Alan Zhao](https://openreview.net/profile?id=~Alan_Zhao1), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1)  
  
- [Paper](https://arxiv.org/pdf/2611.34457)
+ [Paper](https://arxiv.org/pdf/2611.34457) [Project](https://2kxx.github.io/ProxyGenBench/) [Data](https://huggingface.co/datasets/2kxx/ProxyGenBench)      
   
   </div>
   </div>
@@ -271,7 +271,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   
   [Hohin Kwan](https://openreview.net/profile?id=~Hohin_Kwan1), [Xianghao Kong](https://scholar.google.com/citations?user=yQ0CXqUAAAAJ&hl=zh-CN), **Songlin Yang**, [Xuyi Yang](https://openreview.net/profile?id=~Xuyi_Yang1), [Zeyu Zhang](https://openreview.net/profile?id=~Zeyu_Zhang27), [Anyi Rao](https://anyirao.com/)  
  
- [Paper](https://arxiv.org/pdf/2611.40848)
+ [Paper](https://arxiv.org/pdf/2611.40848) [Project](https://mrakas.github.io/claybench/) [Data](https://huggingface.co/datasets/marcuskwan/ClayBench)   
   
   </div>
   </div>
