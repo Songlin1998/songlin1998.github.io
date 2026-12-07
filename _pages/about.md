@@ -453,7 +453,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   
   [Xiaoxu Jin](https://openreview.net/profile?id=~Xiaoxu_Jin1), **Songlin Yang**, [Weinan Guan](https://openreview.net/profile?id=~Weinan_Guan1), [Wei Wang](https://openreview.net/profile?id=~Wei_Wang74),  [Yang Li](https://github.com/yangli-lab), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1)  
 
-  [Chinese Conference on Pattern Recognition and Computer Vision](https://www.prcv.cn/web/#/home), 2026
+  [Chinese Conference on Pattern Recognition and Computer Vision](https://www.prcv.cn/web/#/home), 2026   
   Paper
   
   </div>
