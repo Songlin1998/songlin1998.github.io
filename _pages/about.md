@@ -54,12 +54,12 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 </style>
 <div class="news-scroll">
 
-∙ 2026/12: Successfully passed my PhD Qualifying Examination (PQE) at HKUST.
-∙ 2026/12: Successfully organized <a href="https://cveu.github.io/">SIGGRAPH Asia 2026 AI Film Frontiers Workshop </a> as Chair.<br />
-∙ 2026/08: Two papers are accepted by SIGGRAPH Asia 2026.<br />
-∙ 2026/08: We are organizing <a href="https://cveu.github.io/">the 1st AI Film Frontiers </a> at SIGGRAPH Asia 2026.<br />
+∙ 2026/12: Successfully passed my PhD Qualifying Examination (PQE) at HKUST.<br /> 
+∙ 2026/12: Successfully organized <a href="https://cveu.github.io/">SIGGRAPH Asia 2026 AI Film Frontiers Workshop</a> as Chair.<br />  
+∙ 2026/08: Two papers are accepted by SIGGRAPH Asia 2026.<br />  
+∙ 2026/08: We are organizing <a href="https://cveu.github.io/">the 1st AI Film Frontiers</a> at SIGGRAPH Asia 2026.<br />  
 ∙ 2026/08: One paper is accepted by IEEE TVCG.<br />
-∙ 2026/07: Successfully organized <a href="https://cveu.github.io/event/sig2026.html">SIGGRAPH 2026 CVEU Course and Workshop </a> as Chair.<br />
+∙ 2026/07: Successfully organized <a href="https://cveu.github.io/event/sig2026.html">SIGGRAPH 2026 CVEU Course and Workshop</a> as Chair.<br />
 ∙ 2026/06: One paper is accepted by ECCV 2026.<br />
 ∙ 2026/05: One paper is accepted by ICML 2026.<br />
 ∙ 2026/04: <font color="red">I am granted by </font> <a href="https://join.qq.com/qingyun.html"><font color="red">Tencent Project UP (Qingyun)!</font></a><br />
