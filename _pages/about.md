@@ -277,6 +277,18 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
   </div>
 
+  <div class='paper-box' data-category="video"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/streamjit.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box-text' markdown="1">
+  
+  **StreamJIT: Duplex Inference for Timely Proactive Video Interaction**
+  
+  [Xuyi Yang](https://openreview.net/profile?id=~Xuyi_Yang1), [Xiaohan Wang](https://openreview.net/profile?id=~Xiaohan_Wang19), [Wenhao Zhang](https://openreview.net/profile?id=~Wenhao_Zhang10), [Chenlong Wang](https://openreview.net/profile?id=~Chenlong_Wang3), [Ziyu Xu](https://openreview.net/profile?id=~Ziyu_Xu9), [Hohin Kwan](https://openreview.net/profile?id=~Hohin_Kwan1), [Zheng Ji](https://openreview.net/profile?id=~zheng_ji1), **Songlin Yang**, [Anyi Rao](https://anyirao.com/)  
+ 
+ [Paper](https://arxiv.org/pdf/2612.15490) [Project](https://yxy0807.github.io/StreamJIT/) [Code](https://github.com/YXY0807/StreamJIT)    
+  
+  </div>
+  </div>
+
   <div class='paper-box' data-category="image"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/endogenous.png' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
   
