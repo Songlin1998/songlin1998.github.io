@@ -578,12 +578,14 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
   </div>
 
-# 🎖️ Awards
+# 🎖️ Grants & Awards
 {: #award }
 
-- [Tencent Project UP (Qingyun)](https://join.qq.com/qingyun.html) (2026).
-- [IEEE Signal Processing Society (SPS) Scholarship](https://signalprocessingsociety.org/newsletter/2025/11/congratulations-2025-sps-scholarship-recipients) (2025). 
-- [BSIG Outstanding Thesis Award](http://www.bsig.org.cn/detail/2574) (2024). 
+- NSFC Young Student Basic Research Program (Principal Investigator, 2026-2028).  
+- CCF-Tencent Rhino-Bird Fund (Key Contributor, 2025-2026).  
+- [Tencent Project UP (Qingyun)](https://join.qq.com/qingyun.html) (2026).  
+- [IEEE Signal Processing Society (SPS) Scholarship](https://signalprocessingsociety.org/newsletter/2025/11/congratulations-2025-sps-scholarship-recipients) (2025).  
+- [BSIG Outstanding Thesis Award](http://www.bsig.org.cn/detail/2574) (2024).  
 - National Scholarship - Graduate (2023). 
 - National Scholarship - Bachelor (2018).  
 - Provincial Outstanding Graduate (2021).  
