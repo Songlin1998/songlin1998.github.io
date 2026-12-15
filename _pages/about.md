@@ -581,7 +581,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 # 🎖️ Grants & Awards
 {: #award }
 
-- NSFC Young Student Basic Research Program (Principal Investigator, 2026-2028).  
+- NSFC Young Student Basic Research Program (Principal Investigator, 2027-2028).  
 - CCF-Tencent Rhino-Bird Fund (Key Contributor, 2025-2026).  
 - [Tencent Project UP (Qingyun)](https://join.qq.com/qingyun.html) (2026).  
 - [IEEE Signal Processing Society (SPS) Scholarship](https://signalprocessingsociety.org/newsletter/2025/11/congratulations-2025-sps-scholarship-recipients) (2025).  
