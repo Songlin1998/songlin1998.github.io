@@ -54,6 +54,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 </style>
 <div class="news-scroll">
 
+∙ 2026/12: Four papers are accepted by ICLR 2026.<br />
 ∙ 2026/12: Successfully passed my PhD Qualifying Examination (PQE) at HKUST.<br />
 ∙ 2026/12: Successfully organized <a href="https://cveu.github.io/">SIGGRAPH Asia 2026 AI Film Frontiers Workshop</a> as Chair.<br />
 ∙ 2026/08: Two papers are accepted by SIGGRAPH Asia 2026.<br />
@@ -178,7 +179,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 
 
   
-  <div class='paper-box' data-category="video"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/omniverse.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box' data-category="video"><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/publications/omniverse.png' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
   
   **Adaptive Reward Routing: Dynamic Multi-Reward Optimization for Joint Audio-Video Diffusion via Forward-Process RL**
@@ -240,7 +241,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
 
 
-  <div class='paper-box' data-category="video"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/rewardverse.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box' data-category="video"><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/publications/rewardverse.png' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
   
   **RewardVerse: Rubric-Guided Policy Optimization for Video Reward Modeling**
@@ -248,6 +249,31 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 [Zhenchen Tang](https://openreview.net/profile?id=~Zhenchen_Tang2), [Yang Li](https://openreview.net/profile?id=~Yang_Li69), **Songlin Yang**, [Bo Peng](http://cripac.ia.ac.cn/en/EN/column/item139.shtml), [Xiaotong Zhao](https://openreview.net/profile?id=~Xiaotong_Zhao1), [Shuai Li](https://openreview.net/profile?id=~Shuai_Li20), [Haotian Fan](https://openreview.net/profile?id=~Haotian_Fan3), [Alan Zhao](https://openreview.net/profile?id=~Alan_Zhao1), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1)  
  
  [Paper](https://arxiv.org/pdf/2609.22947) [Project](https://2kxx.github.io/RewardVerse/)  
+  
+  </div>
+  </div>
+
+  <div class='paper-box' data-category="image"><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/publications/mtedit.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box-text' markdown="1">
+  
+  **MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing**
+  
+ [Houyuan Chen](https://openreview.net/profile?id=~Houyuan_Chen1), [Fanzhou Wang](https://openreview.net/profile?id=~Fanzhou_Wang1), [Xiangyu Fan](https://openreview.net/profile?id=~Xiangyu_Fan3), **Songlin Yang**, [Zhitao Yang](https://openreview.net/profile?id=~Zhitao_Yang1), [Lvmin Zhang](https://openreview.net/profile?id=~Lvmin_Zhang1), [Pei Yang](https://openreview.net/profile?id=~Pei_Yang7), [Hao Zhao](https://openreview.net/profile?id=~Hao_Zhao1), [Lei Yang](https://openreview.net/profile?id=~Lei_Yang7), [Anyi Rao](https://anyirao.com/)   
+ 
+  [Paper](https://arxiv.org/pdf/2610.23751v2) [Code](https://github.com/houyuanchen111/mt-forcing)     
+  
+  </div>
+  </div>
+
+  
+  <div class='paper-box' data-category="image"><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/publications/spad.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box-text' markdown="1">
+  
+  **Eliminating Context and Timestep Redundancy from Autoregressive Video Diffusion**
+  
+  [Xianghao Kong](https://scholar.google.com/citations?user=yQ0CXqUAAAAJ&hl=zh-CN), [Shengju Qian](https://openreview.net/profile?id=~Shengju_Qian1), [Zhuoran Zhao](https://openreview.net/profile?id=~Zhuoran_Zhao2), [Songchun Zhang](https://scholar.google.com/citations?user=9M7ln4gAAAAJ&hl=en), **Songlin Yang**, [Xin Wang](https://openreview.net/profile?id=~Xin_WANG90), [Anyi Rao](https://anyirao.com/)  
+ 
+  [Paper](https://openreview.net/forum?id=2b0M6Vi88P&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))   
   
   </div>
   </div>
@@ -314,17 +340,6 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
   </div>
 
-  <div class='paper-box' data-category="image"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/mtedit.png' alt="sym" width="100%"></div></div>
-  <div class='paper-box-text' markdown="1">
-  
-  **MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing**
-  
- [Houyuan Chen](https://openreview.net/profile?id=~Houyuan_Chen1), [Fanzhou Wang](https://openreview.net/profile?id=~Fanzhou_Wang1), [Xiangyu Fan](https://openreview.net/profile?id=~Xiangyu_Fan3), **Songlin Yang**, [Zhitao Yang](https://openreview.net/profile?id=~Zhitao_Yang1), [Lvmin Zhang](https://openreview.net/profile?id=~Lvmin_Zhang1), [Pei Yang](https://openreview.net/profile?id=~Pei_Yang7), [Hao Zhao](https://openreview.net/profile?id=~Hao_Zhao1), [Lei Yang](https://openreview.net/profile?id=~Lei_Yang7), [Anyi Rao](https://anyirao.com/)   
- 
-  [Paper](https://arxiv.org/pdf/2610.23751v2) [Code](https://github.com/houyuanchen111/mt-forcing)     
-  
-  </div>
-  </div>
 
   <div class='paper-box' data-category="image"><div class='paper-box-image'><div><div class="badge">Under Review 2026</div><img src='images/publications/mtforcing.png' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
