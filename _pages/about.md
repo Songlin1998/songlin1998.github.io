@@ -386,7 +386,8 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   **MaSA-Swap: Mask-Guided Self-Attention Blending for In-the-Wild Customized Concept Swapping**
   
   [Beibei Dong](https://openreview.net/profile?id=%7EBeibei_Dong1), **Songlin Yang**, [Dongde Li](https://openreview.net/profile?id=~Dongze_Li1), [Bo Peng](https://openreview.net/profile?id=~Bo_Peng2), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1), [Wei Wang](https://openreview.net/profile?id=~Wei_Wang74)      
- 
+
+  [Visual Intelligence](https://link.springer.com/journal/44267), 2026   
   [Paper](https://link.springer.com/content/pdf/10.1007/s44267-026-00135-z.pdf)     
   
   </div>
