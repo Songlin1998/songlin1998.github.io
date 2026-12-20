@@ -230,7 +230,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
 
   
-  <div class='paper-box' data-category="image"><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/publications/spad.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box' data-category="video"><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/publications/spad.png' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
   
   **Eliminating Context and Timestep Redundancy from Autoregressive Video Diffusion**
