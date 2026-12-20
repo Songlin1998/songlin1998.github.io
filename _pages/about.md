@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a PhD candidate at [MMLab](https://mmlab.ie.cuhk.edu.hk/people.html)@HKUST, [The Hong Kong University of Science and Technology](https://hkust.edu.hk/), supervised by [Anyi Rao](https://anyirao.com/) and [Hongbo Fu](https://hongbofu.people.ust.hk/index.htm). I am supported by [IEEE Signal Processing Society (SPS) Scholarship](https://signalprocessingsociety.org/newsletter/2025/11/congratulations-2025-sps-scholarship-recipients) and [Tencent Project UP (Qingyun)](https://join.qq.com/qingyun.html), and I am the recipient of [BSIG Outstanding Thesis Award](http://www.bsig.org.cn/detail/2574). I am fortunate to have experiences at [NLPR@CASIA](http://cripac.ia.ac.cn/CN/model/index.htm), [Tencent](https://www.tencent.com/en-us/), [Microsoft Research Lab Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/?msockid=217c40e4c66e685d18a456ccc72b690d), [SenseTime Research](https://www.sensetime.com/en/), and [MMLab@NTU](https://www.mmlab-ntu.com/).
+I am a PhD candidate at [MMLab](https://mmlab.ie.cuhk.edu.hk/people.html)@HKUST, [The Hong Kong University of Science and Technology](https://hkust.edu.hk/), supervised by [Anyi Rao](https://anyirao.com/) and [Hongbo Fu](https://hongbofu.people.ust.hk/index.htm). I am supported by NSFC Young Student Basic Research Program, [IEEE Signal Processing Society (SPS) Scholarship](https://signalprocessingsociety.org/newsletter/2025/11/congratulations-2025-sps-scholarship-recipients), and [Tencent Project UP (Qingyun)](https://join.qq.com/qingyun.html), and I am the recipient of [BSIG Outstanding Thesis Award](http://www.bsig.org.cn/detail/2574). I am fortunate to have experiences at [NLPR@CASIA](http://cripac.ia.ac.cn/CN/model/index.htm), [Tencent](https://www.tencent.com/en-us/), [Microsoft Research Lab Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/?msockid=217c40e4c66e685d18a456ccc72b690d), [SenseTime Research](https://www.sensetime.com/en/), and [MMLab@NTU](https://www.mmlab-ntu.com/).
   
 # 🔈**JOIN US!**
 
@@ -55,6 +55,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 <div class="news-scroll">
 
 ∙ 2026/12: Four papers are accepted by ICLR 2027.<br />
+∙ 2026/12: <font color="red">I am granted by NSFC Young Student Basic Research Program</font></a>.<br />
 ∙ 2026/12: Successfully passed my PhD Qualifying Examination (PQE) at HKUST.<br />
 ∙ 2026/12: Successfully organized <a href="https://cveu.github.io/">SIGGRAPH Asia 2026 AI Film Frontiers Workshop</a> as Chair.<br />
 ∙ 2026/08: Two papers are accepted by SIGGRAPH Asia 2026.<br />
@@ -69,12 +70,12 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 ∙ 2026/01: One paper is accepted by ICLR 2026.<br /> 
 ∙ 2025/12: One paper is accepted by Pattern Recognition.<br />
 ∙ 2025/11: One paper is accepted by AAAI 2026.<br />
-∙ 2025/09: <font color="red">I am granted by </font> <a href="https://signalprocessingsociety.org/newsletter/2025/11/congratulations-2025-sps-scholarship-recipients"><font color="red">IEEE Signal Processing Society (SPS) Scholarship!</font></a>.<br />
+∙ 2025/09: <font color="red">I am granted by </font> <a href="https://signalprocessingsociety.org/newsletter/2025/11/congratulations-2025-sps-scholarship-recipients"><font color="red">IEEE Signal Processing Society (SPS) Scholarship</font></a>.<br />
 ∙ 2025/07: One paper is accepted by IEEE TCSVT.<br />
 ∙ 2025/06: One paper is accepted by ICCV 2025.<br />
 ∙ 2025/05: One paper is accepted by ICML 2025.<br />
 ∙ 2025/02: We are organizing <a href="https://cveu.github.io/event/cvpr2025.html">the 6th Workshop on AI for Creative Visual Content Generation Editing and Understanding</a> at CVPR 2025.<br />
-∙ 2024/07: <font color="red">I am awarded the 2024 Outstanding Thesis Award by </font> <a href="http://www.bsig.org.cn/detail/2574"><font color="red">BSIG!</font></a>.<br />
+∙ 2024/07: <font color="red">I am awarded the 2024 Outstanding Thesis Award by </font> <a href="http://www.bsig.org.cn/detail/2574"><font color="red">BSIG</font></a>.<br />
 ∙ 2024/07: One paper is accepted by ACM TOMM.<br />
 ∙ 2024/06: I am invited to give a talk about my Master's thesis (<a href="https://github.com/Songlin1998/songlin1998.github.io/raw/main/docs/Songlin%20Yang-Talk-20240611.pdf">slides</a>).<br />
 ∙ 2024/05: I have successfully defended my Master's thesis.<br />
