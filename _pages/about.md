@@ -55,7 +55,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
 <div class="news-scroll">
 
 ∙ 2026/12: Four papers are accepted by ICLR 2027.<br />
-∙ 2026/12: <font color="red">I am granted by NSFC Young Student Basic Research Program</font></a>.<br />
+∙ 2026/12: <font color="red">I am granted by NSFC Young Student Basic Research Program</font>.<br />
 ∙ 2026/12: Successfully passed my PhD Qualifying Examination (PQE) at HKUST.<br />
 ∙ 2026/12: Successfully organized <a href="https://cveu.github.io/">SIGGRAPH Asia 2026 AI Film Frontiers Workshop</a> as Chair.<br />
 ∙ 2026/08: Two papers are accepted by SIGGRAPH Asia 2026.<br />
