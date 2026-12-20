@@ -380,6 +380,18 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   </div>
   </div>
 
+  <div class='paper-box' data-category="image"><div class='paper-box-image'><div><div class="badge">Visual Intelligence 2026</div><img src='images/publications/masa.png' alt="sym" width="100%"></div></div>
+  <div class='paper-box-text' markdown="1">
+  
+  **MaSA-Swap: Mask-Guided Self-Attention Blending for In-the-Wild Customized Concept Swapping**
+  
+  [Beibei Dong](https://openreview.net/profile?id=%7EBeibei_Dong1), **Songlin Yang**, [Dongde Li](https://openreview.net/profile?id=~Dongze_Li1), [Bo Peng](https://openreview.net/profile?id=~Bo_Peng2), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1), [Wei Wang](https://openreview.net/profile?id=~Wei_Wang74)      
+ 
+  [Paper](https://link.springer.com/content/pdf/10.1007/s44267-026-00135-z.pdf)     
+  
+  </div>
+  </div>
+
   <div class='paper-box' data-category="3d"><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/publications/rggt.jpg' alt="sym" width="100%"></div></div>
   <div class='paper-box-text' markdown="1">
   
