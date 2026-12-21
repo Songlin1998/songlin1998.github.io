@@ -642,7 +642,7 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   - Pattern Recognition (PR)
 - Conference Reviewer
   - AAAI (2023, 2024, 2025, 2026), ICLR (2025, 2026, 2027), NeurIPS (2026)  
-  - ICCV (2025), CVPR (2022, 2023, 2024, 2025, 2026), ECCV (2022, 2024), 3DV (2025), BMVC (2026) 
+  - ICCV (2025), CVPR (2022, 2023, 2024, 2025, 2026, 2027), ECCV (2022, 2024), 3DV (2025), BMVC (2026) 
   - SIGGRAPH (2025), SIGGRAPH Asia (2026), MM (2024), IEEE VR (2027), Eurographics (2027)  
 
 
