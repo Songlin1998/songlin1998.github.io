@@ -186,7 +186,8 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   **Adaptive Reward Routing: Dynamic Multi-Reward Optimization for Joint Audio-Video Diffusion via Forward-Process RL**
   
   **Songlin Yang**, [Xiaotong Zhao](https://openreview.net/profile?id=~Xiaotong_Zhao1), [Jiacheng Zhang](https://openreview.net/profile?id=~Jiacheng_Zhang5), [Zhe Wang](https://openreview.net/profile?id=~Zhe_Wang75), [Toyota Li](https://openreview.net/profile?id=~Toyota_Li1), [Eric Liu](https://openreview.net/profile?id=~Quande_Liu1), [Alan Zhao](https://openreview.net/profile?id=~Alan_Zhao1), [Anyi Rao](https://anyirao.com/)  
- 
+
+  [The Fifteenth International Conference on Learning Representations](https://iclr.cc/), 2027  
  [Paper](https://arxiv.org/abs/2609.37200)
   
   </div>
@@ -211,7 +212,8 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   **RewardVerse: Rubric-Guided Policy Optimization for Video Reward Modeling**
   
 [Zhenchen Tang](https://openreview.net/profile?id=~Zhenchen_Tang2), [Yang Li](https://openreview.net/profile?id=~Yang_Li69), **Songlin Yang**, [Bo Peng](http://cripac.ia.ac.cn/en/EN/column/item139.shtml), [Xiaotong Zhao](https://openreview.net/profile?id=~Xiaotong_Zhao1), [Shuai Li](https://openreview.net/profile?id=~Shuai_Li20), [Haotian Fan](https://openreview.net/profile?id=~Haotian_Fan3), [Alan Zhao](https://openreview.net/profile?id=~Alan_Zhao1), [Jing Dong](https://openreview.net/profile?id=~Jing_Dong1)  
- 
+
+ [The Fifteenth International Conference on Learning Representations](https://iclr.cc/), 2027  
  [Paper](https://arxiv.org/pdf/2609.22947) [Project](https://2kxx.github.io/RewardVerse/)  
   
   </div>
@@ -223,7 +225,8 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   **MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing**
   
  [Houyuan Chen](https://openreview.net/profile?id=~Houyuan_Chen1), [Fanzhou Wang](https://openreview.net/profile?id=~Fanzhou_Wang1), [Xiangyu Fan](https://openreview.net/profile?id=~Xiangyu_Fan3), **Songlin Yang**, [Zhitao Yang](https://openreview.net/profile?id=~Zhitao_Yang1), [Lvmin Zhang](https://openreview.net/profile?id=~Lvmin_Zhang1), [Pei Yang](https://openreview.net/profile?id=~Pei_Yang7), [Hao Zhao](https://openreview.net/profile?id=~Hao_Zhao1), [Lei Yang](https://openreview.net/profile?id=~Lei_Yang7), [Anyi Rao](https://anyirao.com/)   
- 
+
+   [The Fifteenth International Conference on Learning Representations](https://iclr.cc/), 2027  
   [Paper](https://arxiv.org/pdf/2610.23751v2) [Code](https://github.com/houyuanchen111/mt-forcing)     
   
   </div>
@@ -236,7 +239,8 @@ My research seeks to build self-evolving multimodal intelligence by unifying gen
   **Eliminating Context and Timestep Redundancy from Autoregressive Video Diffusion**
   
   [Xianghao Kong](https://scholar.google.com/citations?user=yQ0CXqUAAAAJ&hl=zh-CN), [Shengju Qian](https://openreview.net/profile?id=~Shengju_Qian1), [Zhuoran Zhao](https://openreview.net/profile?id=~Zhuoran_Zhao2), [Songchun Zhang](https://scholar.google.com/citations?user=9M7ln4gAAAAJ&hl=en), **Songlin Yang**, [Xin Wang](https://openreview.net/profile?id=~Xin_WANG90), [Anyi Rao](https://anyirao.com/)  
- 
+
+  [The Fifteenth International Conference on Learning Representations](https://iclr.cc/), 2027  
   [Paper](https://openreview.net/forum?id=2b0M6Vi88P&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))   
   
   </div>
